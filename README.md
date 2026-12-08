@@ -11,7 +11,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/vinicius-lima-de-assis-14778626b/)
 [![Gmail](https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](https://mail.google.com/mail/?view=cm&fs=1&to=vinicius.assis69@gmail.com)
-[![DIO](assets/dio-badge.svg)](https://web.dio.me/users/vinicius_assis69?tab=achievements)
+[![DIO](dio-badge.svg)](https://web.dio.me/users/vinicius_assis69?tab=achievements)
 [![GitHub](https://img.shields.io/badge/Vin1Lima-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/Vin1Lima)
 
 </div>
@@ -84,6 +84,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/vinicius-lima-de-assis-14778626b/)
 [![Gmail](https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](https://mail.google.com/mail/?view=cm&fs=1&to=vinicius.assis69@gmail.com)
-[![DIO](assets/dio-badge.svg)](https://web.dio.me/users/vinicius_assis69?tab=achievements)
+[![DIO](dio-badge.svg)](https://web.dio.me/users/vinicius_assis69?tab=achievements)
 
 </div>
