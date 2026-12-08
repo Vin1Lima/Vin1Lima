@@ -26,6 +26,20 @@
 
 ---
 
+## Projetos
+
+<div align="center">
+
+<a href="https://github.com/Vin1Lima/limpeza-solar">
+  <img src="https://github-readme-stats-lemon-five.vercel.app/api/pin/?username=Vin1Lima&repo=limpeza-solar&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=58A6FF&locale=pt-br" alt="limpeza-solar" />
+</a>
+
+</div>
+
+**[limpeza-solar](https://github.com/Vin1Lima/limpeza-solar):** sistema de limpeza automática de placas solares com ESP32-S3. Controla bombas de água e de detergente, lê um sensor de chuva e pode ser operado por um site.
+
+---
+
 ## Tecnologias
 
 <div align="center">
