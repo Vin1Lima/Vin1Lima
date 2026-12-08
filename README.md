@@ -23,6 +23,7 @@
 - Foco em **eletrônica e sistemas embarcados**, com Arduino e ESP32
 - Programação em **C++** e **Python**
 - Modelagem 3D no **Fusion 360**
+- Aprendendo **PHP** no momento
 
 ---
 
@@ -56,6 +57,10 @@
 ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=58A6FF)
 ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=58A6FF)
 ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)
+
+**Aprendendo**
+
+![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=58A6FF)
 
 </div>
 
