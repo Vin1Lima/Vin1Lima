@@ -54,11 +54,6 @@
 <img height="165" src="https://github-readme-stats-lemon-five.vercel.app/api?username=Vin1Lima&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=58A6FF&ring_color=58A6FF&locale=pt-br" alt="Estatísticas do GitHub" />
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=Vin1Lima&hide_border=true&locale=pt_BR&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=58A6FF" alt="Sequência de contribuições" />
 
-<br/>
-<br/>
-
-<img width="850" src="https://github-readme-activity-graph.vercel.app/graph?username=Vin1Lima&bg_color=0D1117&color=58A6FF&line=58A6FF&point=58A6FF&hide_border=true" alt="Gráfico de atividade" />
-
 </div>
 
 ---
